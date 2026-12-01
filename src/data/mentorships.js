@@ -1,0 +1,67 @@
+export const INITIAL_MENTORSHIPS = [
+  {
+    id: 'ment-1',
+    studentId: 'user-stu-1',
+    alumniId: 'user-alum-1',
+    topic: 'Backend Architecture & Resume Review',
+    message:
+      'Hello Rafiqul bhaiya! I am a 7th-semester SWE student building a Node.js + MySQL project and preparing for backend internships. Could we schedule a 20-minute resume and architecture review?',
+    preferredMode: 'Online (Google Meet)',
+    status: 'accepted',
+    alumniNote: 'Happy to help, Nadia! Please share your GitHub repo and resume link before Friday.',
+    createdAt: '2026-11-18',
+    updatedAt: '2026-11-20',
+  },
+  {
+    id: 'ment-2',
+    studentId: 'user-stu-1',
+    alumniId: 'user-alum-2',
+    topic: 'React Portfolio Feedback',
+    message:
+      'Hi Tasnim apu, I really admire your frontend architecture work at bKash. Would love guidance on structuring my React portfolio projects for junior frontend roles.',
+    preferredMode: 'Online (Zoom)',
+    status: 'pending',
+    alumniNote: '',
+    createdAt: '2026-11-27',
+    updatedAt: '2026-11-27',
+  },
+  {
+    id: 'ment-3',
+    studentId: 'user-stu-2',
+    alumniId: 'user-alum-1',
+    topic: 'System Design Basics for Internships',
+    message:
+      'Assalamu Alaikum bhaiya, I am in my 5th semester focusing on Java and MySQL. Looking for advice on how to start learning practical system design.',
+    preferredMode: 'Online (Google Meet)',
+    status: 'pending',
+    alumniNote: '',
+    createdAt: '2026-11-29',
+    updatedAt: '2026-11-29',
+  },
+  {
+    id: 'ment-4',
+    studentId: 'user-stu-3',
+    alumniId: 'user-alum-6',
+    topic: 'QA Automation Career Path',
+    message:
+      'Hi Nusrat apu, I am graduating soon and interested in SDET roles. Could you guide me on Playwright vs Selenium expectations in Dhaka tech companies?',
+    preferredMode: 'In-Person / Campus',
+    status: 'accepted',
+    alumniNote: 'Sure Farhana! Let us meet after the upcoming Alumni Networking Meetup or over a call.',
+    createdAt: '2026-11-10',
+    updatedAt: '2026-11-12',
+  },
+  {
+    id: 'ment-5',
+    studentId: 'user-stu-2',
+    alumniId: 'user-alum-4',
+    topic: 'Spring Boot Interview Prep',
+    message:
+      'Hello Sadia apu, could you share key Spring Boot topics you recommend for freshers applying to Enosis?',
+    preferredMode: 'Online',
+    status: 'rejected',
+    alumniNote: 'My sprint schedule is full this month—feel free to reach out again next semester!',
+    createdAt: '2026-10-28',
+    updatedAt: '2026-11-02',
+  },
+];
